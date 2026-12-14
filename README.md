@@ -27,13 +27,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/pacman-contribution-graph-dark.svg" />
-    <img src="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph-dark.svg" />
     <img src="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph.svg" alt="Space shooter blasting my contribution graph" />
   </picture>
