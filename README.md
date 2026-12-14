@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/neon-city.svg" width="100%" alt="Rainy neon pixel-art city" />
+  <img src="assets/red-city.svg" width="100%" alt="Red robot watching a rainy pixel-art city" />
 </p>
 
 <p align="center">
