@@ -37,8 +37,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph-dark.svg?v=red" />
-    <img src="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph.svg?v=red" alt="Space shooter blasting my contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph-dark.svg?v=red2" />
+    <img src="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph.svg?v=red2" alt="Space shooter blasting my contribution graph" />
   </picture>
 </p>
 
