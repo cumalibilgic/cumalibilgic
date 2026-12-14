@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/city.svg" width="100%" alt="animated pixel-art city" />
+  <img src="assets/banner.svg" width="100%" alt="animated pixel-art city" />
 </p>
 
 ---
