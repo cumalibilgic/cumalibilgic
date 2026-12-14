@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cumalibilgic"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=ff3fa4&style=flat" alt="profile views" />
 </p>
 
