@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 80" width="800" height="80">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c0610"/>
+      <stop offset="0.25" stop-color="#c8162b"/>
+      <stop offset="0.5" stop-color="#5c0610"/>
+      <stop offset="0.75" stop-color="#c8162b"/>
+      <stop offset="1" stop-color="#5c0610"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-800 0" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.45"/></feComponentTransfer>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <text x="400" y="50" text-anchor="middle" fill="url(#g)" filter="url(#glow)" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="36" letter-spacing="1.5">Hey <tspan font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" opacity=".85">👋</tspan> I'm Cumali Bilgiç</text>
+</svg>
