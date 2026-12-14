@@ -41,7 +41,7 @@
 <h3>📊 GitHub Stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=ff3fa4&icon_color=38d6ff&text_color=c9d1d9" alt="stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=ff3fa4&icon_color=38d6ff&text_color=c9d1d9" alt="stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=cumalibilgic&hide_border=true&background=0D1117&ring=FF3FA4&fire=FF3FA4&currStreakLabel=38D6FF&sideLabels=FF3FA4&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="streak" />
 </p>
 
