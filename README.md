@@ -11,7 +11,17 @@
 </p>
 
 <p align="center">
+  🌃 I build things I'd enjoy using myself<br/>
+  🎮 Into games, pixel art and 3D visuals<br/>
+  🌱 Learning something new every day
+</p>
+
+<br/>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=ff3fa4&style=flat" alt="profile views" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:ff3fa4,100:38d6ff&height=80&section=footer" width="100%" />
 
 <!-- Pixel art: "Warped City" by Luis Zuno (@ansimuz), CC0 - https://opengameart.org/content/warped-city -->
