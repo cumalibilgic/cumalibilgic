@@ -32,6 +32,13 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/galaga-contribution-graph.svg" alt="Space shooter blasting my contribution graph" />
+  </picture>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:8a0012,100:ff2a3c&height=80&section=footer" width="100%" />
 
 <!-- Pixel art: "Warped City" by Luis Zuno (@ansimuz), CC0 - https://opengameart.org/content/warped-city -->
