@@ -38,15 +38,11 @@
 
 ---
 
-### 📊 GitHub Stats & Trophies
+### 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" />
   <img height="165" src="https://streak-stats.demolab.com?user=cumalibilgic&theme=radical&hide_border=true&background=0d1117" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=cumalibilgic&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
 </p>
 
 ---
