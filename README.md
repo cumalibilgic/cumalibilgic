@@ -14,16 +14,22 @@
   <img src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=d4142a&style=flat" alt="profile views" />
 </p>
 
+<img src="assets/space/strip-1.svg" width="100%" alt="" />
+
 <h3 align="center">GitHub Stats &amp; Trophies</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=ff2a3c&icon_color=ff2a3c&ring_color=ff2a3c&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=cumalibilgic&hide_border=true&background=0D1117&ring=FF2A3C&fire=FF2A3C&currStreakLabel=FF2A3C&sideLabels=FF8A94&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&rank_icon=github&hide_border=true&bg_color=30,000000,1a0306&title_color=ff2a3c&icon_color=ff2a3c&ring_color=ff2a3c&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=cumalibilgic&hide_border=true&background=30,000000,1A0306&ring=FF2A3C&fire=FF2A3C&currStreakLabel=FF2A3C&sideLabels=FF8A94&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub streak" />
 </p>
+
+<img src="assets/space/strip-2.svg" width="100%" alt="" />
 
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=cumalibilgic&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=8&row=1" width="100%" alt="GitHub trophies" />
 </p>
+
+<img src="assets/space/strip-3.svg" width="100%" alt="" />
 
 <p align="center">
   <picture>
