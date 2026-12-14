@@ -11,14 +11,6 @@
 </p>
 
 <p align="center">
-  🌃 I build things I'd enjoy using myself<br/>
-  🎮 Into games, pixel art and 3D visuals<br/>
-  🌱 Learning something new every day
-</p>
-
-<br/>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=ff3fa4&style=flat" alt="profile views" />
 </p>
 
