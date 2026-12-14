@@ -49,11 +49,10 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cumalibilgic&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=ff3fa4&icon_color=38d6ff&text_color=c9d1d9" alt="top languages" />
 </p>
 
+<h3>🏙️ Contribution City</h3>
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/output/github-snake.svg" alt="contribution snake" />
-  </picture>
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:ff3fa4,100:38d6ff&height=90&section=footer" width="100%" />
