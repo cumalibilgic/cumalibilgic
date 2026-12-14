@@ -7,5 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/robot-street.svg" width="100%" alt="3D robot in a rainy neon street" />
+  <img src="assets/neon-city.svg" width="100%" alt="Rainy neon pixel-art city" />
 </p>
+
+<!-- Pixel art: "Warped City" by Luis Zuno (@ansimuz), CC0 - https://opengameart.org/content/warped-city -->
