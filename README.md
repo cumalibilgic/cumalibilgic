@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/title-dark.svg" width="640" alt="Hey 👋 I'm Cumali Bilgiç" />
+  <img src="assets/title-red.svg" width="640" alt="Hey 👋 I'm Cumali Bilgiç" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1400&color=B8323F&center=true&vCenter=true&width=520&lines=Software+Engineering+Student;Learning+by+building;Curious+about+how+things+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1400&color=FF2A3C&center=true&vCenter=true&width=520&lines=Software+Engineering+Student;Learning+by+building;Curious+about+how+things+work" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,13 +14,11 @@
   <img src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=d4142a&style=flat" alt="profile views" />
 </p>
 
-<p align="center">
-  <img src="assets/heading-stats.svg" width="100%" alt="GitHub Stats &amp; Trophies" />
-</p>
+<h3 align="center">GitHub Stats &amp; Trophies</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=c8162b&icon_color=b8323f&ring_color=c8162b&text_color=a89a9c" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=cumalibilgic&hide_border=true&background=0D1117&ring=C8162B&fire=C8162B&currStreakLabel=C8162B&sideLabels=B8323F&dates=6E6466&currStreakNum=D8CFD0&sideNums=D8CFD0&stroke=30363D" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=ff2a3c&icon_color=ff2a3c&ring_color=ff2a3c&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=cumalibilgic&hide_border=true&background=0D1117&ring=FF2A3C&fire=FF2A3C&currStreakLabel=FF2A3C&sideLabels=FF8A94&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub streak" />
 </p>
 
 <p align="center">
