@@ -13,8 +13,9 @@
   <img src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=6e40c9&style=flat" alt="profile views" />
 </p>
 
-<!-- Videodaki gibi pixel-art bir GIF istersen: dosyayı bu repoya assets/banner.gif olarak yükle ve alttaki satırın yorumunu kaldır. -->
-<!-- <p align="center"><img src="assets/banner.gif" width="100%" /></p> -->
+<p align="center">
+  <img src="assets/city.svg" width="100%" alt="animated pixel-art city" />
+</p>
 
 ---
 
