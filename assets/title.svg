@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" width="800" height="90">
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff3fa4"/>
+      <stop offset="0.25" stop-color="#b56bff"/>
+      <stop offset="0.5" stop-color="#38d6ff"/>
+      <stop offset="0.75" stop-color="#b56bff"/>
+      <stop offset="1" stop-color="#ff3fa4"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-800 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; font-weight: 700; font-size: 42px; }
+    .wave { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+  </style>
+  <text x="400" y="58" text-anchor="middle" fill="url(#neon)" filter="url(#glow)">Hey <tspan class="wave">👋</tspan> I'm Cumali Bilgiç</text>
+</svg>
