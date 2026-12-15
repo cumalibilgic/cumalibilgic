@@ -16,7 +16,9 @@
 
 <img src="assets/space/strip-1.svg" width="100%" alt="" />
 
-<h3 align="center">GitHub Stats &amp; Trophies</h3>
+<p align="center">
+  <img src="assets/heading-stats-red.svg" width="640" alt="GitHub Stats &amp; Trophies" />
+</p>
 
 <p align="center">
   <img src="assets/space/side-l.svg" height="150" alt="" />
