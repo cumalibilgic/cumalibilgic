@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <img align="middle" src="assets/sky/view-l.svg" width="40%" alt="" />
+  <img align="middle" src="assets/sky/view-l.svg" width="28%" alt="" />
   <img align="middle" src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=d4142a&style=flat" alt="profile views" />
-  <img align="middle" src="assets/sky/view-r.svg" width="40%" alt="" />
+  <img align="middle" src="assets/sky/view-r.svg" width="28%" alt="" />
 </p>
 
 <img src="assets/sky/strip-1.svg" width="100%" alt="" />
