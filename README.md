@@ -19,8 +19,8 @@
 <p align="center">
   <picture><source media="(max-width: 1270px)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/main/assets/neon/heading-plain.svg" /><img align="top" src="assets/neon/heading-stats.svg" width="100%" alt="GitHub Stats &amp; Trophies" /></picture><br/>
   <picture><source media="(max-width: 1270px)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/main/assets/neon/blank.svg" /><img align="top" src="assets/neon/side-l.svg" width="30" alt="" /></picture>
-  <img align="top" height="150" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&rank_icon=github&hide_border=true&bg_color=30,000000,1a0306&title_color=ff2a3c&icon_color=ff2a3c&ring_color=ff2a3c&text_color=c9d1d9" alt="GitHub stats" />
-  <img align="top" height="150" src="https://streak-stats.demolab.com?user=cumalibilgic&hide_border=true&background=30,000000,1A0306&ring=FF2A3C&fire=FF2A3C&currStreakLabel=FF2A3C&sideLabels=FF8A94&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub streak" />
+  <img align="top" height="150" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&cache_seconds=43200&rank_icon=github&hide_border=true&bg_color=30,000000,1a0306&title_color=ff2a3c&icon_color=ff2a3c&ring_color=ff2a3c&text_color=c9d1d9" alt="GitHub stats" />
+  <img align="top" height="150" src="https://streak-stats.demolab.com?user=cumalibilgic&v=2&hide_border=true&background=30,000000,1A0306&ring=FF2A3C&fire=FF2A3C&currStreakLabel=FF2A3C&sideLabels=FF8A94&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub streak" />
   <picture><source media="(max-width: 1270px)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/main/assets/neon/blank.svg" /><img align="top" src="assets/neon/side-r.svg" width="30" alt="" /></picture><br/>
   <picture><source media="(max-width: 1270px)" srcset="https://raw.githubusercontent.com/cumalibilgic/cumalibilgic/main/assets/neon/strip-plain.svg" /><img align="top" src="assets/neon/strip-2.svg" width="100%" alt="" /></picture>
 </p>
