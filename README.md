@@ -11,31 +11,33 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=d4142a&style=flat" alt="profile views" />
+  <img align="middle" src="assets/sky/view-l.svg" width="40%" alt="" />
+  <img align="middle" src="https://komarev.com/ghpvc/?username=cumalibilgic&label=Profile%20views&color=d4142a&style=flat" alt="profile views" />
+  <img align="middle" src="assets/sky/view-r.svg" width="40%" alt="" />
 </p>
 
-<img src="assets/space/strip-1.svg" width="100%" alt="" />
+<img src="assets/sky/strip-1.svg" width="100%" alt="" />
 
 <p align="center">
-  <img src="assets/heading-stats-red.svg" width="640" alt="GitHub Stats &amp; Trophies" />
+  <img src="assets/sky/heading-stats.svg" width="100%" alt="GitHub Stats &amp; Trophies" />
 </p>
 
 <p align="center">
-  <img src="assets/space/side-l.svg" height="150" alt="" />
+  <img src="assets/sky/side-l.svg" height="150" alt="" />
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=cumalibilgic&show_icons=true&rank_icon=github&hide_border=true&bg_color=30,000000,1a0306&title_color=ff2a3c&icon_color=ff2a3c&ring_color=ff2a3c&text_color=c9d1d9" alt="GitHub stats" />
   <img height="150" src="https://streak-stats.demolab.com?user=cumalibilgic&hide_border=true&background=30,000000,1A0306&ring=FF2A3C&fire=FF2A3C&currStreakLabel=FF2A3C&sideLabels=FF8A94&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub streak" />
-  <img src="assets/space/side-r.svg" height="150" alt="" />
+  <img src="assets/sky/side-r.svg" height="150" alt="" />
 </p>
 
-<img src="assets/space/strip-2.svg" width="100%" alt="" />
+<img src="assets/sky/strip-2.svg" width="100%" alt="" />
 
 <p align="center">
-  <img src="assets/space/tro-l.svg" width="5%" alt="" />
+  <img src="assets/sky/tro-l.svg" width="5%" alt="" />
   <img src="https://github-trophies.vercel.app/?username=cumalibilgic&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=8&row=1" width="87%" alt="GitHub trophies" />
-  <img src="assets/space/tro-r.svg" width="5%" alt="" />
+  <img src="assets/sky/tro-r.svg" width="5%" alt="" />
 </p>
 
-<img src="assets/space/strip-3.svg" width="100%" alt="" />
+<img src="assets/sky/strip-3.svg" width="100%" alt="" />
 
 <p align="center">
   <picture>
