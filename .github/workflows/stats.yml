@@ -1,0 +1,33 @@
+name: GitHub stats card
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&bg_color=30,000000,1a0306&title_color=ff2a3c&icon_color=ff2a3c&ring_color=ff2a3c&text_color=c9d1d9
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # Keep the last good card instead of committing an error card
+          fail_on_error: true
+      - name: Commit card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update stats card"
+          git pull --rebase
+          git push
